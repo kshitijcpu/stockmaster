@@ -1,0 +1,6 @@
+{
+  "appId": "com.stockmaster.pro",
+  "appName": "stockmaster-pro",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
